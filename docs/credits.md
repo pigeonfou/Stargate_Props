@@ -1,0 +1,5 @@
+# Sources
+
+- Les dessins des 39 glyphes proviennent de la série « Stargate SG·1 symbol 01.svg » à « Stargate SG·1 symbol 39.svg », par SGC.Alex et les contributeurs de Wikimedia Commons. Le projet en a vectorisé les tracés, simplifié les contours et ajouté du relief. Les tracés adaptés et leurs représentations sous forme de glyphes restent disponibles sous CC BY-SA 3.0. [Collection des glyphes](https://commons.wikimedia.org/wiki/Category:SVG_Stargate_Milky_Way_glyphs) · [Licence](https://creativecommons.org/licenses/by-sa/3.0/)
+- La variante de parement externe utilise la maquette de Gatebuilder, « Stargate SG-1 Kit », Printables nº 1333011. Les fichiers d’origine et leur notice sont disponibles chez l’auteur pour usage personnel. [Modèle de Gatebuilder](https://www.printables.com/model/1333011-stargate-sg-1-kit)
+- Les cotes d’intégration reposent sur les fiches Z82001-P40-ZC1 du 28 septembre 2025 et GX_2H2M6311_40_V1.1 du 21 août 2025, ainsi que sur une estimation des positions à partir de la photo du kit assemblé. La carte et la dalle dans la maquette numérique sont des volumes d’encombrement.

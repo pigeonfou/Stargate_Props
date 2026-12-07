@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="100mm" viewBox="0 0 210 100">
+ <title>Perçages du plateau du socle, vue de dessus, taille réelle</title>
+ <style>text{font-family:sans-serif;fill:#173741;font-size:3.1px}.note{font-size:2.7px}.axis{stroke:#648089;stroke-width:.2;stroke-dasharray:3 1}</style>
+ <rect width="210" height="100" fill="white"/>
+ <text x="12" y="9" style="font-size:5px;font-weight:bold">Porte SG-1 · Perçage du socle</text>
+ <text x="12" y="15">Vue du dessus · Côté spectateur en haut · Impression à 100 %</text>
+ <path class="axis" d="M12 37H198 M105 23V78"/>
+ <text x="12" y="41" class="note">Plan de collage de la façade</text>
+ <g fill="none" stroke="#1b4e68" stroke-width=".35">
+  <circle cx="48" cy="34" r="1.7"/><circle cx="162" cy="34" r="1.7"/>
+  <circle cx="48" cy="67" r="1.7"/><circle cx="162" cy="67" r="1.7"/>
+  <rect x="79" y="51" width="52" height="20"/>
+ </g>
+ <text x="52" y="30" class="note">4 × Ø3,4 · entraxes 114 × 33 mm</text>
+ <text x="105" y="62" text-anchor="middle" class="note">Câbles · 52 × 20 mm</text>
+ <path d="M14 87h50m-50 -1.6v3.2m50 -3.2v3.2" fill="none" stroke="#173741" stroke-width=".32"/>
+ <text x="39" y="93" text-anchor="middle">Contrôle 50 mm</text>
+ <text x="94" y="91">Face du châssis à 128 mm du bord avant</text>
+ <text x="94" y="96" class="note">pour le socle de référence de profondeur 180 mm.</text>
+</svg>

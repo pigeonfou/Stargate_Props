@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/exports/
+/mes_stl_gatebuilder/
+/facade_pour_ecran/
+*.blend1
