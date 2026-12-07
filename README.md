@@ -6,7 +6,8 @@ Porte terrestre de bureau de **280 mm** avec **39 glyphes**, neuf chevrons et un
 
 | Pour… | Fichier |
 |---|---|
-| Imprimer les pièces du projet | [STL à taille finale et notice de montage](impression/Porte_SG1_LCD_280_STL.zip) |
+| Imprimer en résine sur une **Form 4** | [STL segmentés préorientés](impression/Porte_SG1_Form4_STL.zip) · [Choix des pièces et préparation dans PreForm](docs/form4.md) |
+| Imprimer les pièces du projet en filament | [STL à taille finale et notice de montage](impression/Porte_SG1_LCD_280_STL.zip) |
 | Monter l’écran, la carte et la porte sur le socle | [Notice et visserie](docs/montage.md) · [Gabarit de perçage](docs/percage_socle.svg) |
 | Utiliser la façade Gatebuilder avec la piste de 39 glyphes | [Préparation du kit d’origine](docs/gatebuilder.md) |
 | Modifier le châssis ou mesurer les dégagements | [Assemblage STEP avec volumes d’encombrement](modele/Chassis_et_enveloppes.step) |
