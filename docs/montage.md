@@ -1,49 +1,41 @@
-# Montage de la porte avec écran circulaire
+# Montage de la porte Gatebuilder avec écran et chevron motorisé
 
-Toutes les cotes sont en millimètres. Les exports de ce projet sont prêts à imprimer à **100 %**. Le plan du socle de bureau a pour encombrement 300 × 180 × 40. Le centre de la porte est à 180 mm du bureau. Les indications gauche/droite et Q1 à Q4 ci-dessous correspondent à une vue depuis le dos. Q1 se situe en haut à droite, puis Q2 en haut à gauche, Q3 en bas à gauche et Q4 en bas à droite.
+## Repères
 
-## Pièces à imprimer
+Les cotes sont en millimètres. Dans les fichiers assemblés, **X** va à droite en vue de face, **Y** vers midi et **Z** vers le spectateur. Le secteur 01 est à midi. Les suivants se comptent dans le sens horaire. Le secteur électronique 05 se trouve à 160°. Les désignations du manuel Gatebuilder peuvent suivre une autre numérotation.
 
-| Préfixe STL | Pièce | Quantité | Utilisation |
-|---|---|---:|---|
-| 01 | Quartiers du châssis Q1 à Q4 | 1 de chaque | Support de la façade et logement de vitre |
-| 02 | Éclisse | 4 | Raccord des quartiers |
-| 03 | Bride | 4 | Retenue du verre sur patins souples |
-| 04 | Support de carte G et D | 1 de chaque | Appuis isolants indépendants de la dalle |
-| 05 | Quartiers du capot Q1 à Q4 | 1 de chaque | Dos démontable et ventilé |
-| 06 | Berceaux G et D | 1 de chaque | Liaison entre l’anneau et le socle |
-| 07 | Façade de bureau à 13 glyphes par secteur | 1 de chacun des 3 | Variante autonome |
-| 08 | Piste de glyphes pour façade Gatebuilder | 1 de chacun des 3 | Variante Gatebuilder, avec ses propres pièces de façade |
-
-Imprimer le tronc commun 01 à 06 et choisir **07 ou 08**. Les secteurs 07 portent déjà les glyphes. Les secteurs 08 forment uniquement la piste rapportée à la façade Gatebuilder. Pour cette dernière, suivre aussi [la préparation des STL du kit](gatebuilder.md).
-
-Les STL sont orientés pour le tranchage. L’encombrement maximal dans le plan du plateau est de 176,2 × 176,2 mm, hors bordure d’adhérence. Centrer chaque fichier sur le plateau à l’import. Une buse de 0,4 mm convient pour le châssis. Pour conserver les traits fins des glyphes, privilégier une buse de 0,25 mm et vérifier les trajectoires dans l’aperçu du trancheur. Imprimer d’abord un secteur de façade et le quartier Q3 pour essayer le chant de la vitre et un berceau.
-
-## Visserie et appuis
-
-| Usage | Fourniture de départ |
+| Élément | Cote de conception |
 |---|---|
-| Quatre éclisses, quatre brides et deux supports de carte | 16 vis M3 × 8 à tête basse |
-| Capot | 8 vis M3 × 30 |
-| Berceaux sur l’anneau | 2 vis M3 × 14 aux positions X = ±49 et 2 vis M3 × 20 à X = ±62 |
-| Berceaux sur un plateau de 6 mm | 4 vis M3 × 12 par le dessous, avec rondelles |
-| Carte contrôleur | 4 vis M2 à longueur choisie sur la carte reçue, entretoises nylon de 4 mm, rondelles isolantes larges et écrous bas |
-| Vitre et façade | 3 à 4 cales de centrage, ruban mousse fin sur la portée avant, 4 patins arrière ajustés et colle adaptée au plastique de la façade |
+| Porte | Diamètre nominal 280. Enveloppe des reliefs avant/arrière d’environ 20,7 en profondeur. |
+| Écran | Fenêtre Ø207, image active Ø208,01, vitre Ø241,16, logement Ø243,04. Le cache et le parement arrière occultent toute la dalle. |
+| Dos | Cache central Ø213, peau 1,20, relief jusqu’à 0,34 en plus. Neuf panneaux décoratifs au pas de 40°. |
+| Socle assemblé | Emprise 300 × 180. Hauteur du projet sur le bureau environ 289. Écart vertical de 3,5 entre le bas de l’ouverture lumineuse et le palier. |
+| Nappe à six heures | Échancrure de 36 dans l’anneau puis 37 dans le socle. Le renfort d’extrémité a été estimé à environ 33 sur la photo. |
+| Chevron de midi | Seul le V inférieur se déplace. Course de 5 vers le centre. La pointe conserve environ 7,7 de marge devant l’ouverture lumineuse en fin de course. |
 
-Les avant-trous M3 imprimés font Ø2,6 mm. Les préparer sur un essai du même matériau avant le montage. Sur les supports de carte, utiliser des rondelles de diamètre extérieur ≥ 8 mm pour couvrir les lumières de réglage.
+## Imprimer
 
-## Assemblage
+**Form 4.** Utiliser les pièces de 01 à 100 % en millimètres. Chaque STL et son STEP ont la même orientation. La nomenclature CSV donne la quantité de chaque référence. Les huit V fixes et les neuf feux utilisent deux fichiers répétés. Importer les pièces individuellement dans PreForm, conserver leur orientation, choisir la résine réellement chargée, générer les supports et contrôler le radeau, les minima et les zones en cuvette en vue de couches. Protéger les glyphes, les portées de vitre et les rails du chariot des points de contact. Pour une première plaque, essayer le secteur avant 01, le V mobile, le chariot, la poulie et un feu. Les deux parties mobiles se montent ensemble après polymérisation.
 
-1. Poser les quatre quartiers du châssis face plane sur une surface de référence. Fermer les joints avec les quatre éclisses côté dos. Vérifier la planéité et l’ouverture de Ø207. Assembler la façade choisie, placer son chevron supérieur à 12 h, centrer l’ouverture, puis la fixer par petites plages de colle sur le côté plat du châssis. Garder la portée de l’écran propre.
-2. Préparer le socle avant d’installer la vitre. Pour le plateau de profondeur 180, placer le plan de jonction façade/châssis à **128 mm du bord avant**. Les quatre perçages de plateau Ø3,4 sont à **X = ±57**, à **125 et 158 mm du bord avant**. Le passage de câbles mesure **52 × 20** et s’étend entre 142 et 162 mm du bord avant. Percer aussi une sortie à l’arrière du socle selon les câbles utilisés. Le [gabarit à taille réelle](percage_socle.svg) donne les quatre centres et la découpe.
-3. Visser chaque berceau sur le châssis depuis sa face inférieure, puis fixer les berceaux sur le plateau. Laisser libre l’ouverture centrale à six heures.
-4. Mettre des appuis souples d’environ 0,5 mm sur le bord opaque de la portée avant. Présenter l’écran depuis l’arrière. Orienter le kit complet pour que les prises sortent en bas. Le logement Ø243 autour de la vitre nominale Ø241,16 donne 0,92 mm de jeu radial. Centrer avec des cales souples ajustées et un motif blanc affiché. La zone active Ø208,01 déborde de 0,505 mm par côté une fois centrée.
-5. Poser les quatre brides à l’arrière. Leurs patins portent sur le bord opaque du verre, entre les rayons 115 et 119 mm. Mesurer la distance entre chaque bride et le verre et ajuster son patin pour le mettre en contact léger. Les vis plaquent les brides sur le châssis. Elles ne doivent exercer aucune flexion sur le verre. Garder les patins, leurs adhésifs et toute vis hors de la nappe et de la tôle centrale.
-6. Fixer les supports de carte sur leurs deux ancrages chacun. Présenter la carte, prises en bas, dans sa position naturelle sur la nappe. L’entraxe nominal du support est de **49 × 85,5**. Les lumières de **11,2 × 5** permettent de rattraper les cotes estimées sur la photo. Vérifier les quatre trous sur la carte reçue avant de la visser sur les entretoises de 4 mm. Les supports se retouchent indépendamment de la porte dans le fichier CAO.
-7. Poser les câbles branchés dans l’échancrure inférieure du capot, de **52 mm de large × 20 mm de haut**, puis les faire descendre dans le socle sans effort sur la carte. Vérifier les connecteurs et leur rayon de courbure. Fixer les quatre quartiers du capot. Les huit vis restent accessibles pour le démontage.
+**Full.** Utiliser le corps avant et le dos complet chacun d’une pièce, puis le socle et la trappe entiers. S’ajoutent le palier, les huit V fixes, les neuf feux et le mécanisme de midi. Les ensembles de grand diamètre ou de grande largeur demandent une machine plus grande que la Form 4. Chaque STEP/STL conserve sa position de montage. Repositionner les corps sur le plateau du trancheur choisi. Les gabarits de composants du dossier 02 servent à l’intégration.
 
-## Vérification dimensionnelle
+**Finition.** Prévoir une résine opaque pour la structure et du translucide pour les feux et les V. Masquer les ouvertures latérales lumineuses pendant la peinture des lamelles. Les V sont distincts du feu central et des ailes. Le relief de la face arrière est opaque. Un brossage métallique léger permet de lire les neuf secteurs du cache.
 
-Le modèle réserve jusqu’à 7,8 mm pour le module LCD en profondeur. Le plan de pose de la carte se trouve à 21,6 mm de la jonction façade/châssis, le dessous du toit à 36 mm. L’enveloppe simulée des composants culmine à 33,2 mm, soit 2,8 mm de garde. Les fiches disposent d’un volume de contrôle de 44 × 31 × 15 mm. Le diamètre extérieur du châssis est de 280 mm. Le plancher, la vitre et la carte sont indépendants du capot.
+## Monter la porte
 
-Les 20 pièces mécaniques en position montée ont été comparées entre elles et avec six volumes de contrôle, soit 310 comparaisons. Les 20 STL distincts des deux variantes ont été contrôlés pour la fermeture, l’orientation et la continuité du maillage. Le kit écran/carte est supposé fonctionnel. La hauteur réelle des composants, la position exacte des fixations de carte, l’épaisseur des patins et la forme des fiches restent à vérifier sur l’exemplaire reçu. Aucun montage physique n’a été réalisé.
+1. **Anneaux segmentés.** Présenter les neuf éléments avant dans l’ordre et faire de même avec les neuf éléments arrière. Les raccords acceptent deux pions en laiton Ø1,5 × 6 par joint équipé, dans des alésages Ø1,68. Le joint de six heures laisse libre le passage de nappe. Coller les éléments d’une même face sur une surface plane. En version Full, ces deux anneaux sont déjà formés.
+2. **Cache.** En version segmentée, placer les trois secteurs gravés dans leur ordre, relief vers l’extérieur du dos. Coller sur la portée annulaire intérieure du parement arrière, puis coller les joints radiaux. Garder la face intérieure lisse et la lèvre propre. Le cache est solidaire du dos démontable. En Full il est fusionné avec ce dernier.
+3. **Mouvement de midi.** Placer le chariot par l’arrière du secteur 01. Ses deux tétons traversent les lumières de guidage. Présenter le V par l’avant et le relier au chariot par deux pions Ø1 × 4,5 environ. Vérifier la profondeur disponible puis immobiliser les pions dans les deux pièces mobiles. Protéger les rails pendant le collage. Monter la poulie, axe côté arrière, avec une vis M2 × 5 et une entretoise ou rondelle adaptée. La gorge doit tourner librement après serrage. Accrocher un ressort de traction aux deux tétons latéraux, avec environ 6 entre centres au repos et 11 en position basse. Choisir la raideur après essai sur résine.
+4. **Transmission.** Poser une gaine de diamètre extérieur 1,5 dans la rainure, du haut vers le flanc droit puis le socle. Passer un câble souple multibrin d’environ Ø0,3. Au sommet, le câble quitte la butée de gaine, contourne la poulie par-dessous et remonte jusqu’à l’œillet du chariot. Fixer le brin avec une boucle ou un petit manchon adapté. Le modèle assemblé situe la gaine, les deux extrémités du câble, le ressort et le palonnier. Fermer le dos après avoir contrôlé toute la course à la main.
+5. **Éclairage.** Monter un feu central par chevron et les huit V fixes. Les portées du secteur reçoivent les éléments translucides par l’avant. Employer de petits points de fixation démontable sur les bords non éclairés. Laisser libre le V mobile. Installer les LED sur la structure fixe, face aux puits des feux centraux et des deux branches du V. Le couloir annulaire arrière permet de passer les fils et de les sortir vers le socle. Vérifier l’éclairage du V aux deux extrémités de course.
+6. **Écran.** Présenter la dalle depuis le dos du cadre avant, nappe débranchée à six heures. Placer un appui souple d’environ 0,4 sur la portée avant opaque. Centrer la vitre dans le logement. Les quatre doigts du parement arrière nécessitent des patins isolants ajustés à la distance réelle. Leur contact doit être léger sur la périphérie opaque. Présenter le dos et ses neuf vis M2 × 10 à tête basse. Essayer d’abord les avant-trous Ø1,68 sur une chute de la résine choisie.
+7. **Socle.** Coller entre eux les quatre éléments de la coque et, séparément, les quatre éléments de la trappe. Les joints en escalier assurent le positionnement. Descendre la porte équipée dans les selles du socle en guidant uniquement l’extrémité de nappe dans l’ouverture centrale. Faire suivre séparément la transmission et les fils de LED. Fixer la porte par-dessous aux deux appuis X = ±58, avec deux vis M2,5 dont la longueur sera choisie pour un engagement de 5 à 7 dans l’anneau. Poser en dernier le palier rapporté sur ses deux tétons. Sa langue suit le bord de l’ouverture et s’arrête à Z = 4,0, soit 0,5 devant la vitre nominale.
+8. **Électronique.** Fixer la carte LCD sur les quatre lumières de la trappe avec vis M2, rondelles et écrous. Son enveloppe fait 100 × 55 avec entraxes estimés à 85,5 × 49. Le Pi Zero 2 dispose de quatre supports, entraxes 58 × 23. Le servomoteur retenu pour cette version est un Hitec HS-55, avec entre-axes de fixation de 28,6. Présenter les composants et les fiches avant serrage. Raccorder la nappe après fixation de la porte. Vérifier sa longueur et son orientation naturelle sur la carte réelle. Laisser du mou pour pouvoir entrouvrir la trappe, puis déconnecter la nappe avant de la retirer complètement. Relier le Pi à l’entrée HDMI de la carte LCD et utiliser l’ouverture arrière pour les liaisons externes. Le choix du système audio, de l’alimentation et du pilote de LED reste libre.
+9. **Réglage.** Monter le palonnier livré avec le servo et prendre le câble à environ 8 de l’axe. Immobiliser l’extrémité de gaine dans la selle du socle. Régler la tension pour ramener le V au repos sans effort excessif. Un débattement initial de servo d’environ 35 à 40° est un ordre de grandeur. Régler les limites progressivement jusqu’à 5 de translation, sans mettre le servo en butée. Pour l’effet vu en vidéo, viser environ 0,25 s de descente, 0,6 s de maintien et 0,3 s de remontée, avec déclenchement simultané des LED et du son par le Pi. Fixer la trappe avec douze vis M2 × 6 à tête basse.
+10. **Entretien.** Ouvrir la trappe pour les cartes et le servo. Pour déposer la dalle, déconnecter la nappe, libérer la transmission et les fils, retirer le palier et les deux vis de selle, puis extraire la porte vers le haut et déposer son dos. Les vis situées sous le niveau du palier deviennent alors accessibles.
+
+## Contrôles et tolérances
+
+Les solides de la scène ont été comparés entre eux en position de montage. Le chariot et le V ont été contrôlés à 21 positions sur leurs 5 de course. La dépose axiale du dos et de la dalle, l’extraction verticale de la porte et l’enveloppe des composants sur les deux cartes ont été simulées. Les câbles souples représentés sont des tracés nominaux au repos. Les efforts, la déformation de la nappe réelle, les connecteurs branchés, le réglage du ressort, le retrait de la résine et la pose effective des supports demandent un essai physique. Le logiciel de commande du Pi et l’électronique d’éclairage ne font pas partie des fichiers de fabrication mécanique.
+
+Les coordonnées d’assemblage et le nom des solides sont conservés dans le STEP de présentation. Les parties issues des STL du kit sont représentées par des faces planes fermées. Dans certains logiciels CAO, ouvrir d’abord un secteur individuel facilite la manipulation. Les vis, pions, LED et fils de câblage électrique sont des fournitures.
