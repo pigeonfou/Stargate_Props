@@ -19,7 +19,24 @@ def shell_sizes(step):
     if len(sizes)!=disks or not sizes or count:raise ValueError(step)
     return sizes
 
-def verify(folder):
+def check_cad_reader(step,expected):
+    from OCP.STEPControl import STEPControl_Reader
+    from OCP.IFSelect import IFSelect_RetDone
+    from OCP.TopAbs import TopAbs_SOLID
+    from OCP.TopExp import TopExp_Explorer
+    reader=STEPControl_Reader()
+    if reader.ReadFile(str(step))!=IFSelect_RetDone or not reader.TransferRoots():
+        raise ValueError(f"{step}: échec de réouverture CAO")
+    objects=TopExp_Explorer(reader.OneShape(),TopAbs_SOLID)
+    count=0
+    while objects.More():
+        count+=1
+        objects.Next()
+    if count!=expected:
+        raise ValueError(f"{step}: {count} solides relus, {expected} attendus")
+
+
+def verify(folder,open_cad=False):
     files=sorted(folder.rglob('*.stl'));steps={p.with_suffix('.stl') for p in folder.rglob('*.step')}
     if set(files)!=steps or not files:raise ValueError('STL et STEP incomplets')
     rows=list(csv.DictReader((folder/'01_Form4/Nomenclature.csv').open(encoding='utf-8-sig'),delimiter=';'))
@@ -33,6 +50,7 @@ def verify(folder):
         if not np.isfinite(records['n']).all():raise ValueError(p)
         tris=records['p'].astype(float);sizes=shell_sizes(p.with_suffix('.step'))
         if count!=sum(sizes):raise ValueError(p)
+        if open_cad:check_cad_reader(p.with_suffix('.step'),len(sizes))
         if len(sizes)>1 and p.stem!='Porte_SG1_assemblee':raise ValueError(f'{p}: plusieurs corps')
         start=0
         for n in sizes:
@@ -57,4 +75,5 @@ def verify(folder):
 
 if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__);cli.add_argument('sortie',type=Path)
-    verify(cli.parse_args().sortie)
+    cli.add_argument('--ouvrir-step',action='store_true',help='Relire tous les solides avec Open CASCADE (cadquery-ocp).')
+    args=cli.parse_args();verify(args.sortie,args.ouvrir_step)

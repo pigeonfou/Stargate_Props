@@ -62,14 +62,35 @@ def printable(s,label):
 def triangles(s):
     mesh=s.to_mesh64()
     v=np.array(mesh.vert_properties[:,:3]);f=np.asarray(mesh.tri_verts,dtype=np.int64)
-    for i in range(7):
+    for i in range(32):
         vf=v.astype('f4');_,inv,ct=np.unique(vf,axis=0,return_inverse=True,return_counts=True)
-        t=vf[f].astype(float); areas=np.linalg.norm(np.cross(t[:,1]-t[:,0],t[:,2]-t[:,0]),axis=1)
-        broken=np.unique(np.r_[np.flatnonzero(ct[inv]>1),f[areas<1e-13].ravel()])
-        if not len(broken):return t
-        for j in broken:
-            adj=np.unique(f[np.any(f==j,axis=1)]);d=v[adj].mean(axis=0)-v[j]
-            if np.linalg.norm(d)>1e-12:v[j]+=d/np.linalg.norm(d)*.0004*(i+1)
+        duplicates=np.flatnonzero(ct[inv]>1)
+        if len(duplicates):
+            for j in duplicates:
+                adj=np.unique(f[np.any(f==j,axis=1)]);d=v[adj].mean(axis=0)-v[j]
+                if np.linalg.norm(d)>1e-12:v[j]+=d/np.linalg.norm(d)*.0004*(i+1)
+            continue
+        t=vf[f].astype(float)
+        areas=np.linalg.norm(np.cross(t[:,1]-t[:,0],t[:,2]-t[:,0]),axis=1)
+        lengths=np.stack([np.linalg.norm(t[:,k]-t[:,(k+1)%3],axis=1) for k in range(3)],axis=1)
+        # CAD importers discard faces whose height is below their sewing tolerance.
+        skinny=np.flatnonzero(areas<2.e-5*lengths.max(axis=1))
+        if not len(skinny):return t
+        changed=set()
+        for row in skinny:
+            face=f[row]
+            if any(j in changed for j in face):continue
+            k=lengths[row].argmax()
+            a,b,c=face[k],face[(k+1)%3],face[(k+2)%3]
+            along=v[b]-v[a];along/=np.linalg.norm(along)
+            delta=v[c]-v[a];offset=delta-along*(delta@along)
+            if np.linalg.norm(offset)<1e-12:
+                adj=np.unique(f[np.any(f==c,axis=1)]);delta=v[adj].mean(axis=0)-v[c]
+                offset=delta-along*(delta@along)
+            if np.linalg.norm(offset)<1e-12:
+                offset=np.cross(along,(1,0,0) if abs(along[0])<.8 else (0,1,0))
+            v[c]+=offset/np.linalg.norm(offset)*(.00015+.000028*i)
+            changed.add(c)
     raise ValueError('Fusion de sommets à la précision STL')
 def stl_bytes(t):
     rec=np.zeros(len(t),dtype=STL);rec['p']=t

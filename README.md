@@ -22,6 +22,8 @@ python cao/gatebuilder/realiser.py mes_stl_gatebuilder exports
 python cao/gatebuilder/verifier_livraison.py exports
 ```
 
+Pour vérifier également le nombre de solides reconnus par un second moteur CAO, installer `cadquery-ocp` et relancer le vérificateur avec `--ouvrir-step`.
+
 Les STEP contiennent des solides B-rep fermés en millimètres. Les faces planes reproduisent la géométrie des maillages du kit et des adaptations. L’assemblage STEP conserve les noms des solides en position. Les fichiers d’origine de Gatebuilder sont diffusés par leur auteur. Les archives personnelles de fabrication comprennent les dérivés à taille finale.
 
 La première version est un prototype numérique. L’ajustage après polymérisation, la course sous charge, le chemin de la nappe et la position des connecteurs sont à confirmer sur le matériel.
